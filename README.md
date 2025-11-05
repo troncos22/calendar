@@ -122,3 +122,7 @@ Free to use and modify for personal or commercial projects.
 ## Contributing
 
 Feel free to fork and improve this project!
+
+# para convertirlo en una app, ejecutar
+
+pyinstaller --onefile --windowed calendar_app.py
